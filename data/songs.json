@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-11-29T15:32:10+00:00",
-  "newest_seen": "2026-11-29",
+  "updated_at": "2026-11-30T19:10:39+00:00",
+  "newest_seen": "2026-11-30",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -146,9 +146,21 @@
     "DgPpAH4IqnR",
     "DgRk1flI89b",
     "DgUKniJIAhQ",
-    "DgUwIRTodpj"
+    "DgUwIRTodpj",
+    "DgXTxrSofac"
   ],
   "songs": [
+    {
+      "key": "isrc:INT101301480",
+      "title": "Jadoo Ki Jhappi",
+      "artist": "Mika Singh, Neha Kakkar & Sachin-Jigar",
+      "isrc": "INT101301480",
+      "source": "shazam",
+      "first_seen": "2026-11-30",
+      "latest_date": "2026-11-30",
+      "latest_reel": "https://www.instagram.com/reel/DgXTxrSofac/",
+      "apple": "https://music.apple.com/us/album/jadoo-ki-jhappi/1536600356?i=1536600363"
+    },
     {
       "key": "ta:op 9 no 2|emil gilel",
       "title": "\u591c\u66f2Op. 9, No. 2",
