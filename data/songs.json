@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-11-30T19:10:39+00:00",
-  "newest_seen": "2026-11-30",
+  "updated_at": "2026-12-02T02:25:27+00:00",
+  "newest_seen": "2026-12-01",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -147,9 +147,33 @@
     "DgRk1flI89b",
     "DgUKniJIAhQ",
     "DgUwIRTodpj",
-    "DgXTxrSofac"
+    "DgXTxrSofac",
+    "DgZ8NBVoa39",
+    "DgZQ6t2oBpr"
   ],
   "songs": [
+    {
+      "key": "isrc:USSM19400325",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "isrc": "USSM19400325",
+      "source": "shazam",
+      "first_seen": "2026-12-01",
+      "latest_date": "2026-12-01",
+      "latest_reel": "https://www.instagram.com/reel/DgZQ6t2oBpr/",
+      "apple": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+    },
+    {
+      "key": "isrc:INT109900011",
+      "title": "Biwi No. 1",
+      "artist": "Abhijeet & Poornima",
+      "isrc": "INT109900011",
+      "source": "shazam",
+      "first_seen": "2026-12-01",
+      "latest_date": "2026-12-01",
+      "latest_reel": "https://www.instagram.com/reel/DgZ8NBVoa39/",
+      "apple": "https://music.apple.com/us/album/biwi-no-1/1537414622?i=1537414625"
+    },
     {
       "key": "isrc:INT101301480",
       "title": "Jadoo Ki Jhappi",
