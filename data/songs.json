@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-03T07:16:27+00:00",
-  "newest_seen": "2026-12-03",
+  "updated_at": "2026-12-04T14:50:08+00:00",
+  "newest_seen": "2026-12-04",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -152,9 +152,34 @@
     "DgZQ6t2oBpr",
     "Dgb1Sy5I9tj",
     "DgcfHUzoTld",
-    "DgeaP34IfPe"
+    "DgeaP34IfPe",
+    "Dgeo8HvKHPx",
+    "DgfFeGAoAfq",
+    "Dgh1OKRq5vn"
   ],
   "songs": [
+    {
+      "key": "isrc:QM7282022872",
+      "title": "Dynamite",
+      "artist": "BTS",
+      "isrc": "QM7282022872",
+      "source": "shazam",
+      "first_seen": "2026-12-04",
+      "latest_date": "2026-12-04",
+      "latest_reel": "https://www.instagram.com/reel/Dgeo8HvKHPx/",
+      "apple": "https://music.apple.com/us/album/dynamite-live/1823627665?i=1823627863"
+    },
+    {
+      "key": "isrc:INY091100039",
+      "title": "Jigar Da Tukda",
+      "artist": "Salim Merchant & Shraddha Pandit",
+      "isrc": "INY091100039",
+      "source": "shazam",
+      "first_seen": "2026-12-04",
+      "latest_date": "2026-12-04",
+      "latest_reel": "https://www.instagram.com/reel/Dgh1OKRq5vn/",
+      "apple": "https://music.apple.com/us/album/jigar-da-tukda-from-ladies-vs-ricky-bahl/1715120574?i=1715120575"
+    },
     {
       "key": "isrc:GBSGZ0900030",
       "title": "Bebo",
@@ -165,6 +190,17 @@
       "latest_date": "2026-12-03",
       "latest_reel": "https://www.instagram.com/reel/DgeaP34IfPe/",
       "apple": "https://music.apple.com/us/album/bebo-club-mix/1842063719?i=1842063740"
+    },
+    {
+      "key": "isrc:INH100361320",
+      "title": "Sajan Sajan Teri Dulhan",
+      "artist": "Alka Yagnik",
+      "isrc": "INH100361320",
+      "source": "shazam",
+      "first_seen": "2026-12-03",
+      "latest_date": "2026-12-03",
+      "latest_reel": "https://www.instagram.com/reel/DgfFeGAoAfq/",
+      "apple": "https://music.apple.com/us/album/sajan-sajan-teri-dulhan-afro-mix/1867123124?i=1867123126"
     },
     {
       "key": "isrc:INS180705751",
