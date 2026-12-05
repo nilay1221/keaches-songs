@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-04T14:50:08+00:00",
-  "newest_seen": "2026-12-04",
+  "updated_at": "2026-12-05T15:37:11+00:00",
+  "newest_seen": "2026-12-05",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -155,9 +155,21 @@
     "DgeaP34IfPe",
     "Dgeo8HvKHPx",
     "DgfFeGAoAfq",
-    "Dgh1OKRq5vn"
+    "Dgh1OKRq5vn",
+    "DgkZeT0qraA"
   ],
   "songs": [
+    {
+      "key": "isrc:INS182601366",
+      "title": "Hum Pyaar Karne Wale",
+      "artist": "Shashwat Sachdev, Qveen Herby, Anuradha Paudwal, Udit Narayan, Anand-Milind & Sameer Anjaan",
+      "isrc": "INS182601366",
+      "source": "shazam",
+      "first_seen": "2026-12-05",
+      "latest_date": "2026-12-05",
+      "latest_reel": "https://www.instagram.com/reel/DgkZeT0qraA/",
+      "apple": "https://music.apple.com/us/album/hum-pyaar-karne-wale-from-dhurandhar-the-revenge/1886407745?i=1886407746"
+    },
     {
       "key": "isrc:QM7282022872",
       "title": "Dynamite",
