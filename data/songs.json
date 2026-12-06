@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-05T15:37:11+00:00",
-  "newest_seen": "2026-12-05",
+  "updated_at": "2026-12-06T15:39:27+00:00",
+  "newest_seen": "2026-12-06",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -156,9 +156,33 @@
     "Dgeo8HvKHPx",
     "DgfFeGAoAfq",
     "Dgh1OKRq5vn",
-    "DgkZeT0qraA"
+    "DgjwPoMq1uF",
+    "DgkZeT0qraA",
+    "DgmxtSuyuZ1"
   ],
   "songs": [
+    {
+      "key": "isrc:USSM19902991",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "isrc": "USSM19902991",
+      "source": "shazam",
+      "first_seen": "2026-12-06",
+      "latest_date": "2026-12-06",
+      "latest_reel": "https://www.instagram.com/reel/DgmxtSuyuZ1/",
+      "apple": "https://music.apple.com/us/album/billie-jean/269572838?i=269573364"
+    },
+    {
+      "key": "isrc:USUM72404101",
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "isrc": "USUM72404101",
+      "source": "shazam",
+      "first_seen": "2026-12-06",
+      "latest_date": "2026-12-06",
+      "latest_reel": "https://www.instagram.com/reel/DgjwPoMq1uF/",
+      "apple": "https://music.apple.com/us/album/please-please-please/1795512297?i=1795513492"
+    },
     {
       "key": "isrc:INS182601366",
       "title": "Hum Pyaar Karne Wale",
