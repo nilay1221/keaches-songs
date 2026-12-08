@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-06T15:39:27+00:00",
-  "newest_seen": "2026-12-06",
+  "updated_at": "2026-12-08T18:23:25+00:00",
+  "newest_seen": "2026-12-08",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -158,9 +158,57 @@
     "Dgh1OKRq5vn",
     "DgjwPoMq1uF",
     "DgkZeT0qraA",
-    "DgmxtSuyuZ1"
+    "DgmxtSuyuZ1",
+    "Dgo78zYKI_X",
+    "Dgou4fKot6u",
+    "DgpjNp8Iv6h",
+    "DgrQ_RUoXwd"
   ],
   "songs": [
+    {
+      "key": "isrc:INS180606924",
+      "title": "Tainu Leke (From \"Salaam-E-Ishq\")",
+      "artist": "Sonu Nigam & Mahalakshmi Iyer",
+      "isrc": "INS180606924",
+      "source": "shazam",
+      "first_seen": "2026-12-08",
+      "latest_date": "2026-12-08",
+      "latest_reel": "https://www.instagram.com/reel/DgrQ_RUoXwd/",
+      "apple": "https://music.apple.com/us/album/tainu-leke-from-salaam-e-ishq/1786059485?i=1786059498"
+    },
+    {
+      "key": "isrc:INV119800029",
+      "title": "Chaiyya Chaiyya (From \"Dil Se\")",
+      "artist": "Sukhwinder Singh & Sapna Awasthi",
+      "isrc": "INV119800029",
+      "source": "shazam",
+      "first_seen": "2026-12-08",
+      "latest_date": "2026-12-08",
+      "latest_reel": "https://www.instagram.com/reel/Dgo78zYKI_X/",
+      "apple": "https://music.apple.com/us/album/chaiyya-chaiyya-from-dil-se/1123991036?i=1123991201"
+    },
+    {
+      "key": "isrc:INS180810382",
+      "title": "You Get Me Rockin' & Reeling",
+      "artist": "Pritam & Neeraj Shridhar",
+      "isrc": "INS180810382",
+      "source": "shazam",
+      "first_seen": "2026-12-07",
+      "latest_date": "2026-12-07",
+      "latest_reel": "https://www.instagram.com/reel/DgpjNp8Iv6h/",
+      "apple": "https://music.apple.com/us/album/you-get-me-rockin-reeling-video-edit/1131670058?i=1131670304"
+    },
+    {
+      "key": "isrc:INS181305657",
+      "title": "Party All Night",
+      "artist": "Yo Yo Honey Singh",
+      "isrc": "INS181305657",
+      "source": "shazam",
+      "first_seen": "2026-12-07",
+      "latest_date": "2026-12-07",
+      "latest_reel": "https://www.instagram.com/reel/Dgou4fKot6u/",
+      "apple": "https://music.apple.com/us/album/party-all-night-from-boss/1180526269?i=1180526285"
+    },
     {
       "key": "isrc:USSM19902991",
       "title": "Billie Jean",
