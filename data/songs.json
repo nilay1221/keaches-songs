@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-09T20:56:34+00:00",
-  "newest_seen": "2026-12-09",
+  "updated_at": "2026-12-10T22:40:27+00:00",
+  "newest_seen": "2026-12-10",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -164,9 +164,33 @@
     "DgpjNp8Iv6h",
     "DgrQ_RUoXwd",
     "Dgt9_kDolKM",
-    "DgunDiJqpDy"
+    "DguF5PmKRLL",
+    "DgunDiJqpDy",
+    "DgwfHg0ossj"
   ],
   "songs": [
+    {
+      "key": "isrc:GBSGZ1300120",
+      "title": "Ishqaun Dhishqyaun",
+      "artist": "Sanjay Leela Bhansali, Aditya Narayan & Siddharth - Garima",
+      "isrc": "GBSGZ1300120",
+      "source": "shazam",
+      "first_seen": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "latest_reel": "https://www.instagram.com/reel/DguF5PmKRLL/",
+      "apple": "https://music.apple.com/us/album/ishqaun-dhishqyaun/1842063311?i=1842063596"
+    },
+    {
+      "key": "isrc:USA2P1270480",
+      "title": "Love Chord",
+      "artist": "Paco Angel",
+      "isrc": "USA2P1270480",
+      "source": "shazam",
+      "first_seen": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "latest_reel": "https://www.instagram.com/reel/DgwfHg0ossj/",
+      "apple": "https://music.apple.com/us/album/love-chord/571467932?i=571467947"
+    },
     {
       "key": "isrc:INS181700929",
       "title": "Main Tera Boyfriend",
