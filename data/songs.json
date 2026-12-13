@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-12T22:09:43+00:00",
-  "newest_seen": "2026-12-12",
+  "updated_at": "2026-12-13T21:32:41+00:00",
+  "newest_seen": "2026-12-13",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -166,9 +166,22 @@
     "Dgt9_kDolKM",
     "DguF5PmKRLL",
     "DgunDiJqpDy",
-    "DgwfHg0ossj"
+    "DgwfHg0ossj",
+    "DgzFfZRIOJa",
+    "Dgzrot3yhLM"
   ],
   "songs": [
+    {
+      "key": "ta:bejeweled|taylor swift",
+      "title": "Bejeweled",
+      "artist": "Taylor Swift",
+      "isrc": null,
+      "source": "instagram",
+      "first_seen": "2026-12-13",
+      "latest_date": "2026-12-13",
+      "latest_reel": "https://www.instagram.com/reel/Dg4J-TDotGn/",
+      "apple": "https://music.apple.com/us/album/bejeweled/1645937456?i=1645938109"
+    },
     {
       "key": "ta:ek garam chai ki pyali|anu malik",
       "title": "Ek Garam Chai Ki Pyali",
