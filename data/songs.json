@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-18T12:43:19+00:00",
-  "newest_seen": "2026-12-18",
+  "updated_at": "2026-12-19T12:03:43+00:00",
+  "newest_seen": "2026-12-19",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -180,9 +180,33 @@
     "DhAxWODolSn",
     "DhDDzMUoR4o",
     "DhFI0LYoCsq",
-    "DhFpmxfoWN9"
+    "DhFRHWDo24d",
+    "DhFpmxfoWN9",
+    "DhIOeeFIdRW"
   ],
   "songs": [
+    {
+      "key": "isrc:INT101900046",
+      "title": "Party On My Mind (Jhankar)",
+      "artist": "KK, Shefali Alvares, Yo Yo Honey Singh & Pritam",
+      "isrc": "INT101900046",
+      "source": "shazam",
+      "first_seen": "2026-12-19",
+      "latest_date": "2026-12-19",
+      "latest_reel": "https://www.instagram.com/reel/DhIOeeFIdRW/",
+      "apple": "https://music.apple.com/us/album/party-on-my-mind-jhankar/1613741774?i=1613742037"
+    },
+    {
+      "key": "isrc:INS180810381",
+      "title": "Love Mera Hit Hit (From \"Billu\")",
+      "artist": "Neeraj Shridhar & Tulsi Kumar",
+      "isrc": "INS180810381",
+      "source": "shazam",
+      "first_seen": "2026-12-19",
+      "latest_date": "2026-12-19",
+      "latest_reel": "https://www.instagram.com/reel/DhFRHWDo24d/",
+      "apple": "https://music.apple.com/us/album/love-mera-hit-hit-from-billu/1687052345?i=1687052571"
+    },
     {
       "key": "isrc:INS180703282",
       "title": "You're My Love",
