@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-22T13:59:17+00:00",
-  "newest_seen": "2026-12-22",
+  "updated_at": "2026-12-23T13:46:32+00:00",
+  "newest_seen": "2026-12-23",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -184,12 +184,25 @@
     "DhFpmxfoWN9",
     "DhIOeeFIdRW",
     "DhKP3hsIwmS",
+    "DhM-neXIoHO",
     "DhMwB43oWyJ",
     "DhNmUyToFM2",
     "DhP9MDdo8pM",
-    "DhPT3TfoCw1"
+    "DhPT3TfoCw1",
+    "DhR40ivIMoi"
   ],
   "songs": [
+    {
+      "key": "isrc:USUG11901472",
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "isrc": "USUG11901472",
+      "source": "shazam",
+      "first_seen": "2026-12-22",
+      "latest_date": "2026-12-23",
+      "latest_reel": "https://www.instagram.com/reel/DhR40ivIMoi/",
+      "apple": "https://music.apple.com/us/album/cruel-summer/1468058165?i=1468058171"
+    },
     {
       "key": "isrc:GBBBM8400019",
       "title": "Last Christmas (Single Version)",
