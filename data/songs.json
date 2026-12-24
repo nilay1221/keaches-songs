@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-23T13:46:32+00:00",
-  "newest_seen": "2026-12-23",
+  "updated_at": "2026-12-24T13:51:43+00:00",
+  "newest_seen": "2026-12-24",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -189,9 +189,33 @@
     "DhNmUyToFM2",
     "DhP9MDdo8pM",
     "DhPT3TfoCw1",
-    "DhR40ivIMoi"
+    "DhR40ivIMoi",
+    "DhUhwb0otn8",
+    "DhVVfA8o0Fp"
   ],
   "songs": [
+    {
+      "key": "isrc:USRC17002573",
+      "title": "Feliz Navidad",
+      "artist": "Jos\u00e9 Feliciano",
+      "isrc": "USRC17002573",
+      "source": "shazam",
+      "first_seen": "2026-12-24",
+      "latest_date": "2026-12-24",
+      "latest_reel": "https://www.instagram.com/reel/DhVVfA8o0Fp/",
+      "apple": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
+    },
+    {
+      "key": "isrc:INUM70500666",
+      "title": "Janu Meri Jaan (From \"Shaan\")",
+      "artist": "Mohd. Rafi, Kishore Kumar, Asha Bhosle, Usha Mangeshkar & R.D. Burman",
+      "isrc": "INUM70500666",
+      "source": "shazam",
+      "first_seen": "2026-12-24",
+      "latest_date": "2026-12-24",
+      "latest_reel": "https://www.instagram.com/reel/DhUhwb0otn8/",
+      "apple": "https://music.apple.com/us/album/janu-meri-jaan-from-shaan/1443244118?i=1443244394"
+    },
     {
       "key": "isrc:USUG11901472",
       "title": "Cruel Summer",
