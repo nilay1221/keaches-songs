@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-24T13:51:43+00:00",
-  "newest_seen": "2026-12-24",
+  "updated_at": "2026-12-25T13:45:26+00:00",
+  "newest_seen": "2026-12-25",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -191,9 +191,21 @@
     "DhPT3TfoCw1",
     "DhR40ivIMoi",
     "DhUhwb0otn8",
-    "DhVVfA8o0Fp"
+    "DhVVfA8o0Fp",
+    "DhX5GNyodIw"
   ],
   "songs": [
+    {
+      "key": "isrc:INS182604573",
+      "title": "Daddy Cool - KING Version (From \"KING\")",
+      "artist": "Sachin-Jigar, Boney M., Arijit Singh, Shilpa Rao & Kumaar",
+      "isrc": "INS182604573",
+      "source": "shazam",
+      "first_seen": "2026-12-25",
+      "latest_date": "2026-12-25",
+      "latest_reel": "https://www.instagram.com/reel/DhX5GNyodIw/",
+      "apple": "https://music.apple.com/us/album/daddy-cool-king-version-from-king/6840033876?i=6840033877"
+    },
     {
       "key": "isrc:USRC17002573",
       "title": "Feliz Navidad",
