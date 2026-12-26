@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2026-12-25T13:45:26+00:00",
-  "newest_seen": "2026-12-25",
+  "updated_at": "2026-12-26T13:00:30+00:00",
+  "newest_seen": "2026-12-26",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -192,9 +192,21 @@
     "DhR40ivIMoi",
     "DhUhwb0otn8",
     "DhVVfA8o0Fp",
-    "DhX5GNyodIw"
+    "DhX5GNyodIw",
+    "DhZnbEyobLo"
   ],
   "songs": [
+    {
+      "key": "isrc:USCW61980503",
+      "title": "Aaj Shanibar",
+      "artist": "Rupa",
+      "isrc": "USCW61980503",
+      "source": "shazam",
+      "first_seen": "2026-12-26",
+      "latest_date": "2026-12-26",
+      "latest_reel": "https://www.instagram.com/reel/DhZnbEyobLo/",
+      "apple": "https://music.apple.com/us/album/aaj-shanibar/1449797947?i=1449797965"
+    },
     {
       "key": "isrc:INS182604573",
       "title": "Daddy Cool - KING Version (From \"KING\")",
