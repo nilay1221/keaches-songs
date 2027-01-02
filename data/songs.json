@@ -1,8 +1,8 @@
 {
   "version": 1,
   "username": "keaches",
-  "updated_at": "2027-01-01T14:56:39+00:00",
-  "newest_seen": "2026-12-31",
+  "updated_at": "2027-01-02T13:41:37+00:00",
+  "newest_seen": "2027-01-02",
   "seen_shortcodes": [
     "DYhd9RxonEv",
     "DZcDfAxoZqf",
@@ -201,9 +201,21 @@
     "DhiIB27I8Wp",
     "DhkrDMxoHdg",
     "DhmiyhvonnV",
-    "DhnRLinIDe0"
+    "DhnRLinIDe0",
+    "DhrtQQ1oJhv"
   ],
   "songs": [
+    {
+      "key": "ta:free fire|kushi khatun",
+      "title": "Free Fire",
+      "artist": "Kushi Khatun",
+      "isrc": null,
+      "source": "shazam",
+      "first_seen": "2027-01-02",
+      "latest_date": "2027-01-02",
+      "latest_reel": "https://www.instagram.com/reel/DhrtQQ1oJhv/",
+      "apple": "https://music.apple.com/search?term=Free%20Fire%20Kushi%20Khatun"
+    },
     {
       "key": "isrc:INT101900046",
       "title": "Party On My Mind (Jhankar)",
